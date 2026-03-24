@@ -1,0 +1,5 @@
+-keep class com.comfyui.studio.** { *; }
+-keepclassmembers class * { @android.webkit.JavascriptInterface <methods>; }
+-keep class com.google.gson.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*

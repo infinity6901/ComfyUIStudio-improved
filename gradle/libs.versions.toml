@@ -1,0 +1,44 @@
+[versions]
+agp             = "8.5.0"
+kotlin          = "2.0.0"
+ksp             = "2.0.0-1.0.21"
+coreKtx         = "1.13.1"
+lifecycleRt     = "2.8.2"
+activityCompose = "1.9.0"
+composeBom      = "2024.06.00"
+navCompose      = "2.7.7"
+room            = "2.6.1"
+datastore       = "1.1.1"
+okhttp          = "4.12.0"
+gson            = "2.11.0"
+coil            = "2.6.0"
+coroutines      = "1.8.1"
+
+[libraries]
+androidx-core-ktx              = { group = "androidx.core",              name = "core-ktx",                    version.ref = "coreKtx" }
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle",         name = "lifecycle-runtime-ktx",       version.ref = "lifecycleRt" }
+androidx-lifecycle-viewmodel   = { group = "androidx.lifecycle",         name = "lifecycle-viewmodel-compose",  version.ref = "lifecycleRt" }
+androidx-activity-compose      = { group = "androidx.activity",          name = "activity-compose",            version.ref = "activityCompose" }
+compose-bom                    = { group = "androidx.compose",           name = "compose-bom",                 version.ref = "composeBom" }
+compose-ui                     = { group = "androidx.compose.ui",        name = "ui" }
+compose-ui-graphics            = { group = "androidx.compose.ui",        name = "ui-graphics" }
+compose-ui-tooling-preview     = { group = "androidx.compose.ui",        name = "ui-tooling-preview" }
+compose-material3              = { group = "androidx.compose.material3", name = "material3" }
+compose-icons-extended         = { group = "androidx.compose.material",  name = "material-icons-extended" }
+compose-foundation             = { group = "androidx.compose.foundation", name = "foundation" }
+nav-compose                    = { group = "androidx.navigation",         name = "navigation-compose",          version.ref = "navCompose" }
+room-runtime                   = { group = "androidx.room",              name = "room-runtime",                version.ref = "room" }
+room-ktx                       = { group = "androidx.room",              name = "room-ktx",                    version.ref = "room" }
+room-compiler                  = { group = "androidx.room",              name = "room-compiler",               version.ref = "room" }
+datastore-prefs                = { group = "androidx.datastore",         name = "datastore-preferences",       version.ref = "datastore" }
+okhttp                         = { group = "com.squareup.okhttp3",       name = "okhttp",                      version.ref = "okhttp" }
+gson                           = { group = "com.google.code.gson",       name = "gson",                        version.ref = "gson" }
+coil-compose                   = { group = "io.coil-kt",                 name = "coil-compose",                version.ref = "coil" }
+kotlinx-coroutines-android     = { group = "org.jetbrains.kotlinx",      name = "kotlinx-coroutines-android",  version.ref = "coroutines" }
+compose-ui-tooling             = { group = "androidx.compose.ui",        name = "ui-tooling" }
+
+[plugins]
+android-application = { id = "com.android.application",            version.ref = "agp" }
+kotlin-android      = { id = "org.jetbrains.kotlin.android",       version.ref = "kotlin" }
+kotlin-compose      = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+ksp                 = { id = "com.google.devtools.ksp",             version.ref = "ksp" }
